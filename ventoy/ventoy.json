@@ -1,0 +1,158 @@
+{
+    "theme":{
+        "file":[
+            "/ventoy/ventoy-just-black/theme.txt",
+            "/ventoy/ventoy-just-black/theme_legacy.txt"
+        ],
+        "default_file": 1,
+        "resolution_fit": 1
+    },
+    "menu_alias":[
+        {
+            "image": "/memtest86+.iso",
+            "alias": "memtest86+"
+        },
+        {
+            "image": "/nixos-graphical-25.11.x86_64.iso",
+            "alias": "nixos 25.11"
+        },
+        {
+            "image": "/systemrescue-12.03-amd64.iso",
+            "alias": "systemrescue 12.03"
+        },
+        {
+            "image": "/talos-amd64.iso",
+            "alias": "talos"
+        },
+        {
+            "image": "/truenas-scale-25.10.1.iso",
+            "alias": "truenas scale 25.10.1"
+        },
+        {
+            "image": "/ubuntu-24.04.4-desktop-amd64.iso",
+            "alias": "ubuntu 24.04.4 lts"
+        },
+        {
+            "image": "/win11_25h2_x64.iso",
+            "alias": "win 11 25h2"
+        }
+    ],
+    "menu_tip":{
+        "tips":[
+            {
+                "image": "/Tools/MEMTEST86+.iso",
+                "tip": "Test system RAM for errors."
+            }
+        ]
+    },
+    "menu_class":[
+        {
+            "key": "nixos",
+            "class": "nixos"
+        },
+        {
+            "key": "debian",
+            "class": "debian"
+        },
+        {
+            "key": "centos",
+            "class": "centos"
+        },
+        {
+            "key": "fedora",
+            "class": "fedora"
+        },
+        {
+            "key": "gentoo",
+            "class": "gentoo"
+        },
+        {
+            "key": "manjaro",
+            "class": "manjaro"
+        },
+        {
+            "key": "suse",
+            "class": "opensuse"
+        },
+        {
+            "key": "mint",
+            "class": "linuxmint"
+        },
+        {
+            "key": "pop",
+            "class": "popos"
+        },
+        {
+            "key": "redhat",
+            "class": "redhat"
+        },
+        {
+            "key": "slack",
+            "class": "slackware"
+        },
+        {
+            "key": "steam",
+            "class": "steam"
+        },
+        {
+            "key": "tails",
+            "class": "tails"
+        },
+        {
+            "key": "talos",
+            "class": "talos"
+        },
+        {
+            "key": "truenas",
+            "class": "truenas"
+        },
+        {
+            "key": "void",
+            "class": "void"
+        },
+        {
+            "key": "zorin",
+            "class": "zorin"
+        },
+        {
+            "key": "win",
+            "class": "windows"
+        },
+        {
+            "key": "windows",
+            "class": "windows"
+        },
+        {
+            "key": "alpine",
+            "class": "alpinelinux"
+        },
+        {
+            "key": "arch",
+            "class": "archlinux"
+        },
+        {
+            "key": "archlinux",
+            "class": "archlinux"
+        },
+        {
+            "key": "kali",
+            "class": "kalilinux"
+        },
+        {
+            "key": "ubuntu",
+            "class": "ubuntu_original"
+        },
+        {
+            "key": "rocky",
+            "class": "rockylinux"
+        },
+        {
+            "key": "win11",
+            "class": "windows"
+        },
+        {
+            "key": "win 11",
+            "class": "windows"
+        }
+    ]
+}
